@@ -34,9 +34,9 @@ export const STRATA = [
         x: 9,
         y: 8,
         type: 'avatar',
-        label: 'C0UGARCLAW AVATAR',
+        label: 'C0UGARCLAW',
         badge: 'BIO // ABOUT ME',
-        title: 'c0ugarclaw // Applied Geophysicist & Computational Builder',
+        title: 'c0ugarclaw // Soham Biswas // Geophysicist',
         summary:
           'M.Sc. Tech Applied Geophysics candidate at IIT (ISM) Dhanbad with a Physics Honours background from Jadavpur University. Bridging subsurface geophysical modeling, inverse theory, GPU-accelerated scientific computing, and deep learning.',
         details: [
