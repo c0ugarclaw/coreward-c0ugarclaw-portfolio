@@ -156,6 +156,16 @@ export default function InspectionModal({ landmark, stratum, onClose }) {
                 <ExternalLink className="h-3 w-3" />
               </a>
             )}
+            {landmark.links?.cv && (
+            <a
+                href={`${import.meta.env.BASE_URL}${landmark.links.cv.replace(/^\//, '')}`}
+                download="c0ugarclaw_CV.pdf"
+                onClick={() => retroAudio.playChime()}
+                className="pixel-btn inline-flex items-center gap-2 border-2 border-emerald-400 bg-emerald-950/90 px-3 py-2 text-xs font-bold text-emerald-300 hover:bg-emerald-900"
+            >
+                [↓] DOWNLOAD CV (PDF)
+            </a>
+            )}
           </div>
         )}
 
