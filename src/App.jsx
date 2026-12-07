@@ -13,7 +13,7 @@ export default function App() {
   const [activeStratumIndex, setActiveStratumIndex] = useState(0);
   const [telemetry, setTelemetry] = useState(() => interpolateTelemetry(0, 0));
   const [inspectedLandmark, setInspectedLandmark] = useState(null);
-  const [isMuted, setIsMuted] = useState(true);
+  const [isMuted, setIsMuted] = useState(false);
 
   const activeStratum = STRATA[activeStratumIndex] || STRATA[0];
 
