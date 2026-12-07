@@ -44,6 +44,10 @@ export const STRATA = [
           'Builder of open-source scientific libraries, custom Python/Rust tools, and physics-guided machine learning workflows.',
           'Walk with WASD / Arrow Keys or Click anywhere. Step into the central geothermal shaft (or use the right Depth Gauge / keys 1–7) to descend through Earth’s interior.',
         ],
+        links: {
+          cv: '/c0ugarclaw_CV.pdf',
+          github: 'https://github.com/c0ugarclaw',
+        },
         tags: ['Applied Geophysics', 'IIT (ISM) Dhanbad', 'Scientific Computing', 'AI/ML in Earth Science'],
       },
       {
@@ -58,7 +62,7 @@ export const STRATA = [
           'Currently researching Deep Learning super-sampling of airborne radiometric & magnetic spatial grids at IIT (ISM) Dhanbad while developing open-source geophysical and ML crates.',
         details: [
           'Stratum 02 (Upper Crust): Programming, Geophysical Software, HPC & Soft Skills',
-          'Stratum 03 (Lower Crust): PowerLOG, Necromancer & og lib',
+          'Stratum 03 (Lower Crust): PowerLOG, NeuroMancer & log_lib',
           'Stratum 04 (Upper Mantle): Research Interests in Inversion & Earth AI',
           'Stratum 05 (Lower Mantle): Academic Background (IIT ISM, Jadavpur Univ.)',
           'Stratum 06 (Upper Core): Research Internship & Hackathon Achievements',
@@ -486,7 +490,12 @@ export const STRATA = [
         contact: {
           email: 'demos.shm199@gmail.com',
           github: 'https://github.com/c0ugarclaw',
-          crate: 'https://crates.io/crates',
+          crate: 'https://crates.io/users/c0ugarclaw',
+        },
+        links: {
+          cv: '/c0ugarclaw_CV.pdf',
+          github: 'https://github.com/c0ugarclaw',
+          crates: 'https://crates.io/users/c0ugarclaw',
         },
         tags: ['Contacts', 'GitHub', 'Email', 'Collaboration'],
       },
