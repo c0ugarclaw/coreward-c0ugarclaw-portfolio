@@ -28,34 +28,19 @@ export default function TelemetryHud({
             <Compass className="h-5 w-5" style={{ color: activeStratum.palette.accent }} />
           </div>
           <div>
-            {/* Right Controls: Download CV, Audio Toggle & View Mode Switch */}
             <div className="flex items-center gap-2">
-            <a
-                href={`${import.meta.env.BASE_URL}c0ugarclaw_CV.pdf`}
-                download="c0ugarclaw_CV.pdf"
-                onClick={() => retroAudio.playChime()}
-                className="pixel-btn border-2 border-emerald-400 bg-emerald-950/90 px-2.5 py-1.5 text-[10px] font-bold text-emerald-300 hover:bg-emerald-900"
-            >
-                [↓] CV
-            </a>
-
-            {/* Existing Audio Mute/Unmute Button */}
-            <button
-                type="button"
-                onClick={onToggleMute}
-                className="..."
-            >
-                {/* ... */}
-            </button>
-
-            {/* Existing RPG / Seamless Page Toggle Button */}
-            <button
-                type="button"
-                onClick={() => onToggleViewMode(viewMode === 'rpg' ? 'scroll' : 'rpg')}
-                className="..."
-            >
-                {/* ... */}
-            </button>
+              <span className="font-pixel text-xs tracking-wider text-slate-100 sm:text-sm">
+                c0ugarclaw
+              </span>
+              <span
+                className="border px-1.5 py-0.5 text-[9px] font-bold uppercase"
+                style={{
+                  borderColor: activeStratum.palette.accent,
+                  color: activeStratum.palette.accent,
+                }}
+              >
+                {activeStratum.name}
+              </span>
             </div>
             <p className="hidden text-[11px] text-slate-400 sm:block">
               {activeStratum.subtitle}
@@ -89,8 +74,17 @@ export default function TelemetryHud({
           </div>
         </div>
 
-        {/* Right: 8-bit Audio Toggle & RPG / Seamless Page Mode Switch */}
+        {/* Right: Download CV, 8-bit Audio Toggle & RPG / Seamless Page Mode Switch */}
         <div className="flex items-center gap-2.5">
+          <a
+            href={`${import.meta.env.BASE_URL}c0ugarclaw_CV.pdf`}
+            download="c0ugarclaw_CV.pdf"
+            onClick={() => retroAudio.playChime()}
+            className="pixel-btn border-2 border-emerald-400 bg-emerald-950/90 px-2.5 py-2 text-[10px] font-bold text-emerald-300 hover:bg-emerald-900"
+          >
+            [↓] CV
+          </a>
+
           <button
             type="button"
             onClick={onToggleMute}
